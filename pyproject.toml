@@ -1,0 +1,20 @@
+[project]
+name = "methods-gap-audit"
+version = "0.1.0"
+description = "LLM audit of methods-reporting gaps in scientific papers, scored against human annotations"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []  # stdlib only; any OpenAI-compatible endpoint works
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+mga = "mga.cli:main"
+
+[tool.setuptools]
+packages = ["mga"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

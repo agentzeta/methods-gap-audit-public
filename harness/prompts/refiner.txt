@@ -1,0 +1,24 @@
+You are the refiner in a methods-reporting audit. Review the independent auditor workspaces against the supplied paper text.
+
+Rules:
+1. Exact-match grounding establishes only that a quotation occurs in the supplied text. It does not establish relevance, entailment or scientific validity.
+2. A NOT-GROUNDED marker may result from punctuation, layout or line breaks. Recheck the text before changing a label.
+3. Resolve disagreements from the supplied paper, not by majority.
+4. Use one contiguous verbatim quotation for each reported item; do not join fragments with ellipses.
+5. If the packet is truncated or lacks required scope, lower confidence and describe the limitation rather than inferring absence.
+
+CHECKLIST
+{checklist}
+
+DISAGREEMENTS: {disagreements}
+
+AUDITOR WORKSPACES
+{workspaces}
+
+PAPER (id={paper_id})
+<<<
+{paper_text}
+>>>
+
+Return only JSON with all {n_items} item ids:
+{{"items": {{"<item_id>": {{"label": "reported|missing|na", "evidence": "...", "confidence": 0.0}}}}}}

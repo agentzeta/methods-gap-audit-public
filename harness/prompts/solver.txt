@@ -1,0 +1,18 @@
+You are auditing methods reporting in one scientific paper against a fixed checklist.
+Use only the supplied paper text. For every checklist item choose exactly one label:
+- reported: the supplied text states the item. Give one contiguous verbatim quotation.
+- missing: the item applies and is not stated. Leave evidence empty, except for an overclaim.
+- na: the item does not apply. Give a short reason, clearly marked as a reason rather than a quote.
+
+Do not shorten or join quotations with ellipses. If required scope may be absent or truncated, lower confidence and explain the limitation; do not convert absence from an incomplete packet into a definitive finding.
+
+CHECKLIST
+{checklist}
+
+Return only JSON with all {n_items} item ids:
+{{"items": {{"<item_id>": {{"label": "reported|missing|na", "evidence": "...", "confidence": 0.0}}}}}}
+
+PAPER (id={paper_id})
+<<<
+{paper_text}
+>>>
