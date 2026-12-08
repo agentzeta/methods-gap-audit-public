@@ -14,6 +14,8 @@ mga template --paper-id demo --annotator initials
 
 The bundled paper is synthetic. No private paper corpus, credentials, hidden labels, personal data, or model outputs are included.
 
+The epistemic boundary is specified in [`VALIDITY_CONTRACT.md`](VALIDITY_CONTRACT.md) and `schema/validity-contract.schema.json`: byte-exact correspondence never implies scientific support.
+
 Interactive audit demonstration: https://agentzeta.github.io/methods-gap-audit-public/
 
 MIT licensed.

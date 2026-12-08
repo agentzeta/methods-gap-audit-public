@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentzeta.github.io/methods-gap-audit-public/schema/validity-contract.schema.json",
+  "title": "Methods Gap Audit Validity Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["claim_id", "correspondence_status", "support_status", "scope_complete", "checks_performed", "checks_not_performed", "provenance_hash"],
+  "properties": {
+    "claim_id": {"type": "string", "minLength": 1},
+    "correspondence_status": {"enum": ["matched", "not_matched", "not_checked"]},
+    "support_status": {"enum": ["supports", "does_not_support", "unclear", "not_evaluated"]},
+    "scope_complete": {"type": "boolean"},
+    "checks_performed": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "checks_not_performed": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "provenance_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
